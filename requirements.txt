@@ -1,0 +1,2 @@
+# Production dependencies
+# (Usually managed via pyproject.toml)

@@ -1,0 +1,6 @@
+- Don't introduce unnecessary abstractions.
+- Don't introduce generic base classes.
+- Don't create interfaces for single implementations.
+- Don't introduce dependency injection unnecessarily.
+- Don't wrap everything in Pydantic models.
+- Don't create a class when a function will suffice.
