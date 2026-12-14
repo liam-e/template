@@ -29,15 +29,21 @@ This is a lean, fast, and standardized project template designed for local AI de
    make test
    ```
 
-## 🤖 AI Agent Instructions (OpenCode / Gemma 4)
+## 🤖 AI Agent Instructions
 
-When working on this project as an AI agent, follow these principles:
+When working on this project as an AI agent, **strictly follow `AGENTS.md`**.
 
-1. **No Unnecessary Abstractions:** Do not create interfaces for single implementations. Do not use dependency injection unless strictly required by complexity.
-2. **Prefer Functions:** Do not create a class if a function will suffice.
-3. **Context Awareness:** Always check `src/` for existing logic before creating new modules.
-4. **Test-Driven Development:** For any new feature in `src/`, create a corresponding test in `tests/` and run `make test` to verify.
-5. **Linting:** Ensure code follows standard formatting by running `make lint`.
+### Key Commands
+- **Setup:** `make dev-install`
+- **Test:** `make test`
+- **Lint & Format:** `make lint && make format`
+- **Type Check:** `make type-check`
+
+### Workflow
+1. **Read `AGENTS.md`** before making any changes.
+2. **Check `src/`** for existing logic.
+3. **Create tests** in `tests/` for every new feature.
+4. **Run `make test`**, `make lint`, and `make type-check` frequently.
 
 ## 🛠 Development Workflow
 
