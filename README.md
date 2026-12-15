@@ -6,7 +6,6 @@ This is a lean, fast, and standardized project template designed for local AI de
 
 - `src/`: Core application logic. Keep this directory clean and focused.
 - `tests/`: Unit and integration tests. Mirror the `src/` structure for easy discovery.
-- `docs/`: Project documentation (Sphinx, MkDocs, or plain Markdown).
 - `Makefile`: The primary interface for standard developer tasks.
 
 ## 🚀 Quickstart (For Humans)
